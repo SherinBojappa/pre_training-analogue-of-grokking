@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+# large / external inputs
+c4_training_texts.jsonl
+ckpts/
+lm_eval_results/
+# regenerated figures
+*.png
+*.pdf
